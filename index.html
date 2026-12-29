@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kaluwara Sigiriya</title>
+<meta name="description" content="A small family kitchen on Old Airport Road, Sigiriya. Rice and curry cooked fresh on a wood fire, and a cooking class where you do the cooking. Call or write to book.">
+<!-- Remove this line when the restaurant approves the site and it becomes the official one. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17120d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kaluwara Sigiriya">
+<meta property="og:description" content="Anyone can cook. Let's cook with Ishy.">
+<!-- og:url and og:image need the full address. Change them if the site moves. -->
+<meta property="og:url" content="https://madusankapalliyaguru04-stack.github.io/kaluwara/">
+<meta property="og:image" content="https://madusankapalliyaguru04-stack.github.io/kaluwara/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400;900&family=Yaldevi:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#food">Skip to the menu</a>
+
+<!-- Remove this strip when the restaurant approves the site. -->
+<p class="concept-strip">Design concept, not the official website</p>
+
+<header class="top">
+  <a class="mark" href="#kitchen">Kaluwara <span lang="si">කලුවර</span></a>
+  <nav aria-label="Main">
+    <a href="#food">Food</a>
+    <a href="#class">Cooking class</a>
+    <a href="#find">Find us</a>
+    <a class="nav-book" href="#write">Book</a>
+  </nav>
+</header>
+
+<main>
+  <!-- The kitchen: tap the bowls and a curry cooks in the pot -->
+  <section class="kitchen" id="kitchen" aria-label="Kaluwara kitchen">
+    <canvas id="wall" aria-hidden="true"></canvas>
+    <div class="glow" aria-hidden="true"></div>
+
+    <div class="sign">
+      <i class="rope" aria-hidden="true"></i><i class="rope" aria-hidden="true"></i>
+      <h1 class="board"><span class="paint">Anyone can cook <span>Let's cook with <em>Ishy</em></span></span></h1>
+    </div>
+
+    <div class="intro">
+      <p>Kaluwara is a small family kitchen in Sigiriya. Eat rice and curry from the wood fire, or take the class and cook it yourself.</p>
+      <p class="acts"><a class="btn" href="#write">Book a class or a meal</a><a class="btn bare" href="tel:+94741743420">Call 074 174 3420</a></p>
+    </div>
+
+    <div class="slot" id="slot">
+      <canvas id="pot" role="img" aria-label="A clay pot on a wood fire. Drag to stir."></canvas>
+      <div class="say" id="say">
+        <p id="saytext" aria-live="polite">Tap a bowl to start cooking.</p>
+        <p class="say-acts"><button type="button" class="btn small" id="stir" hidden>Stir</button><a class="btn small" id="real" href="#write" hidden>Cook a real one</a><button type="button" class="btn small bare" id="again" hidden>Start again</button></p>
+      </div>
+    </div>
+
+    <div class="bowls" id="bowls" role="group" aria-label="Ingredients"></div>
+  </section>
+
+  <!-- Food -->
+  <section class="food" id="food">
+    <div class="wrap">
+      <h2 class="vh">Food: chicken or vegetables</h2>
+      <div class="ask" role="group" aria-label="Choose your meal">
+        <button type="button" id="ask-c" aria-pressed="true">Chicken</button>
+        <span>or</span>
+        <button type="button" id="ask-v" aria-pressed="false">vegetables?</button>
+      </div>
+      <div class="food-text">
+        <p class="big">That is the whole menu. One set meal of rice and curries, cooked after you arrive, and you can eat as much as you like.</p>
+        <p>The pots change from day to day. These are dishes guests have had here. If you want something special, ask before you come.</p>
+      </div>
+      <ul class="planks" id="planks"></ul>
+      <dl class="facts">
+        <div><dt>Allergies</dt><dd>Tell them. They ask before they start cooking.</dd></div>
+        <div><dt>Vegan</dt><dd>Yes, just say so when you book.</dd></div>
+        <div><dt>Price</dt><dd>Ask when you book.</dd></div>
+        <div><dt>Paying</dt><dd>Cash only</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Cooking class -->
+  <section class="class" id="class">
+    <div class="wrap">
+      <div class="class-board board">
+        <h2><span class="paint">In the class, you do the cooking</span></h2>
+        <ol class="steps" id="steps"></ol>
+      </div>
+      <div class="class-foot">
+        <p>One couple made six curries in October 2026, far more than they could finish. Another group cooked for four hours.</p>
+        <p>No time for a class? Order a meal and ask to help while it cooks.</p>
+        <a class="btn" href="#write" data-want="class">Write to Ishy about a class</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes on the wall -->
+  <section class="notes" aria-label="What guests say">
+    <div class="wrap">
+      <figure class="note note-a">
+        <blockquote>“I would return to Sri Lanka just to eat here again!”</blockquote>
+        <figcaption>Juanma, Google review, September 2026</figcaption>
+      </figure>
+      <p class="note note-b"><b>5.0</b> on Google<br>from 347 reviews</p>
+      <p class="note note-c"><b>5.0</b> on Tripadvisor<br>from 5 reviews</p>
+      <p class="notes-text">The real kitchen walls are covered in notes from guests. Bring a pen.</p>
+    </div>
+  </section>
+
+  <!-- The booking is a letter -->
+  <section class="write" id="write">
+    <div class="wrap">
+      <div class="write-text">
+        <h2><span class="paint">Write to Ishy</span></h2>
+        <p>There are only three tables, so send a note first. Fill in the gaps and it opens in WhatsApp, ready to send.</p>
+        <p>Your place is booked when Ishy says yes. If you are running late, send another message.</p>
+        <p class="acts"><a class="btn bare" href="tel:+94741743420">Or call 074 174 3420</a></p>
+      </div>
+      <form class="letter" id="letter" autocomplete="off">
+        <p class="dear">Dear Ishy,</p>
+        <p>we would like
+          <select id="l-want" aria-label="Class or meal"><option value="class">a cooking class</option><option value="meal">to come and eat</option></select>
+          on <input type="date" id="l-date" aria-label="Date" required>
+          at <input type="time" id="l-time" aria-label="Time" value="18:00" required>.</p>
+        <p>We are
+          <span class="count"><button type="button" id="l-less" aria-label="One person less">−</button><output id="l-people" aria-label="People">2</output><button type="button" id="l-more" aria-label="One person more">+</button></span>
+          <span id="l-word">people</span> and we eat
+          <select id="l-eat" aria-label="Chicken or vegetables"><option value="chicken">chicken</option><option value="only vegetables">only vegetables</option><option value="vegan food">vegan food</option><option value="both chicken and vegetables">some of each</option></select>.</p>
+        <p>Allergies: <input type="text" id="l-allergy" aria-label="Allergies" placeholder="none" maxlength="80"></p>
+        <p>From <input type="text" id="l-name" aria-label="Your name" placeholder="your name" maxlength="50" autocomplete="name"></p>
+        <a class="btn wa" id="l-send" target="_blank" rel="noopener" href="https://wa.me/94741743420">Open in WhatsApp</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- Find us -->
+  <section class="find" id="find">
+    <div class="wrap">
+      <div class="map-board board">
+        <h2><span class="paint">2.7 km from Sigiriya Rock</span></h2>
+        <div class="map" id="map"></div>
+      </div>
+      <div class="find-text">
+        <address>Old Airport Road, Ehalagala<br>Sigiriya 21120</address>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=7.9497378,80.7384132" target="_blank" rel="noopener">Directions in Google Maps</a>
+        <dl>
+          <div><dt>Open</dt><dd>Listed as open 24 hours, every day. Call first so the fire is lit when you get there.</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+94741743420">+94 74 174 3420</a></dd></div>
+          <div><dt>Parking</dt><dd>Free</dd></div>
+          <div><dt>After dark</dt><dd>Wild elephants sometimes walk near here. Ask the family about a ride back to your hotel.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="night" id="night" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="foot-name">Kaluwara <span lang="si">කලුවර</span></p>
+    <p><a href="https://www.instagram.com/kaluwara_restaurant/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.facebook.com/p/%E0%B6%9A%E0%B6%BD%E0%B7%94%E0%B7%80%E0%B6%BB-Resturent-100092330261580/" target="_blank" rel="noopener">Facebook</a> <a href="tel:+94741743420">Call</a></p>
+    <!-- Remove this line when the restaurant approves the site. -->
+    <p class="concept">Design concept prepared for Kaluwara. This is not the restaurant's official website. All pictures are drawings, not photos of the place.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a href="#food">Food</a>
+  <a href="#class">Class</a>
+  <a href="#find">Find us</a>
+  <a class="on" href="#write">Book</a>
+</div>
+
+<!-- Rough edges, so the lettering looks brushed on -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="brush" x="-2%" y="-5%" width="104%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+</svg>
+
+<script src="kitchen.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
